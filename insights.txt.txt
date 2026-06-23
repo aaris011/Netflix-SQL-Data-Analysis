@@ -1,0 +1,39 @@
+1. Movies account for a larger share of Netflix content than TV Shows.
+
+2. The United States has the highest number of titles available on Netflix.
+
+3. India and Japan are among the leading contributors to Netflix's content library.
+
+4. TV-MA and TV-14 are the most frequently used content ratings.
+
+5. Netflix experienced rapid content growth after 2015.
+
+6. Content production peaked in recent years, showing Netflix's aggressive expansion strategy.
+
+7. A few directors have contributed multiple titles, while most directors have only one title.
+
+8. Drama and International Movies are among the most dominant genres.
+
+9. Netflix maintains a diverse content library spanning multiple decades.
+
+10. Most movies have a feature-length duration, indicating a focus on full-length entertainment.
+
+11. Monthly content additions suggest seasonal trends in Netflix's release strategy.
+
+12. TV Shows represent a smaller but significant portion of the platform's catalog.
+
+13. Content ratings indicate that Netflix mainly targets mature audiences.
+
+14. The platform offers content from several countries, reflecting its global reach.
+
+15. Genre distribution shows strong user demand for drama-based content.
+
+16. The majority of titles belong to the modern streaming era rather than older decades.
+
+17. Window function analysis revealed ranking differences among countries by content volume.
+
+18. Country-wise analysis highlights the dominance of North America and Asia in content production.
+
+19. SQL aggregation techniques helped uncover hidden trends and content patterns.
+
+20. The analysis demonstrates how SQL can transform raw entertainment data into actionable insights.
